@@ -9,7 +9,7 @@ import plotly.express as px
 
 st.set_page_config(page_title="Student Performance Predictor", page_icon="🎓", layout="wide")
 
-DATA_PATH = Path(__file__).parent / "data" / "student_performance.csv"
+DATA_PATH = Path(__file__).parent / "student_performance.csv"
 FEATURES = ["attendance", "study_hours", "previous_marks", "assignment_score", "backlogs"]
 TARGET = "performance_score"
 
